@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FisioClinic Sitges · Fisioterapia y rehabilitación en Sitges</title>
+<meta name="description" content="FisioClinic Centre de Rehabilitació: fisioterapia y rehabilitación en la Ctra. de les Costes de Sitges. Valoración individual, ejercicio terapéutico y trato cercano. 4,9 en Google con 60 reseñas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Crect%20width%3D'24'%20height%3D'24'%20rx%3D'5'%20fill%3D'%232dd4bf'%2F%3E%3Cg%20transform%3D'translate(4%204)%20scale(.67)'%20fill%3D'none'%20stroke%3D'%23042f2e'%20stroke-width%3D'2.4'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Crect%20x%3D%228.5%22%20y%3D%222.5%22%20width%3D%227%22%20height%3D%224%22%20rx%3D%221.5%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%228.5%22%20width%3D%228%22%20height%3D%224%22%20rx%3D%221.5%22%2F%3E%3Crect%20x%3D%228.5%22%20y%3D%2214.5%22%20width%3D%227%22%20height%3D%224%22%20rx%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M10.5%2020.5h3%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<style>
+  :root {
+    --negro: #0d1514;
+    --grafito: #14201f;
+    --linea: rgba(255,255,255,.1);
+    --rojo: #2dd4bf;
+    --rojo-osc: #0f766e;
+    --sobre-acento: #042f2e;
+    --rojo-claro: #ccfbf1;
+    --rojo-texto: #5eead4;
+    --crema: #f2f7f6;
+    --texto: #262b31;
+    --suave: #5d6570;
+    --blanco: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Barlow', system-ui, sans-serif; color: var(--texto); background: var(--crema); line-height: 1.6; font-size: 17px; }
+  a { color: inherit; text-decoration: none; }
+  .envoltura { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3, .marca { font-family: 'Barlow Condensed', sans-serif; text-transform: uppercase; letter-spacing: .01em; line-height: 1.02; }
+  header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--negro) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--linea); }
+  .cab { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 12px; }
+  .marca { display: flex; align-items: center; gap: 12px; color: var(--blanco); font-size: 1.45rem; font-weight: 800; }
+  .marca .ico-marca { width: 38px; height: 38px; border-radius: 9px; background: var(--rojo); display: grid; place-items: center; flex: none; }
+  .marca .ico-marca svg { width: 22px; height: 22px; fill: none; stroke: var(--sobre-acento); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .marca small { display: block; font-family: 'Barlow', sans-serif; font-size: .7rem; font-weight: 500; letter-spacing: .14em; color: #aab2bc; }
+  nav { display: flex; align-items: center; gap: 28px; }
+  nav a.enl { color: #cfd5dc; font-weight: 500; font-size: .95rem; }
+  nav a.enl:hover { color: var(--blanco); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; background: var(--rojo); color: var(--sobre-acento); font-weight: 600; padding: 13px 24px; border-radius: 8px; transition: background .2s, transform .2s; white-space: nowrap; }
+  .btn:hover { background: var(--rojo-osc); transform: translateY(-1px); }
+  .btn svg { width: 18px; height: 18px; fill: currentColor; }
+  .btn-linea { background: transparent; color: var(--blanco); border: 2px solid rgba(255,255,255,.35); }
+  .btn-linea:hover { background: rgba(255,255,255,.08); border-color: var(--blanco); }
+  .btn-wa { background: #25d366; color: #fff; }
+  .btn-wa:hover { background: #1fb457; }
+  .btn-peq { padding: 10px 18px; font-size: .95rem; }
+  .portada { position: relative; overflow: hidden; background: var(--negro); color: var(--blanco); padding: 96px 0 110px; }
+  .portada::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(-45deg, rgba(255,255,255,.025) 0 2px, transparent 2px 22px); }
+  .portada::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: repeating-linear-gradient(90deg, var(--rojo) 0 46px, var(--negro) 46px 60px); opacity: .9; }
+  .portada .envoltura { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+  .etiqueta { display: inline-flex; align-items: center; gap: 8px; background: color-mix(in srgb, var(--rojo) 14%, transparent); color: var(--rojo-texto); border: 1px solid color-mix(in srgb, var(--rojo) 40%, transparent); padding: 6px 14px; border-radius: 999px; font-size: .85rem; font-weight: 600; letter-spacing: .04em; }
+  .portada h1 { font-size: clamp(2.8rem, 6.4vw, 5.2rem); font-weight: 800; margin: 22px 0 20px; }
+  .portada h1 em { font-style: normal; color: var(--rojo); }
+  .portada p.lead { font-size: 1.2rem; color: #c9d0d8; max-width: 540px; }
+  .acciones { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 34px; }
+  .datos { display: flex; gap: 14px; margin-top: 42px; flex-wrap: wrap; }
+  .dato { background: rgba(255,255,255,.05); border: 1px solid var(--linea); border-radius: 12px; padding: 14px 20px; display: flex; align-items: center; gap: 14px; }
+  .dato b { font-family: 'Barlow Condensed', sans-serif; font-size: 2.3rem; font-weight: 800; color: var(--blanco); line-height: 1; }
+  .dato span { font-size: .85rem; color: #aab2bc; line-height: 1.3; }
+  .dato span strong { display: block; color: #ffc94d; font-size: .95rem; letter-spacing: .06em; }
+  .ilustracion svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 30px 40px rgba(0,0,0,.45)); }
+  section { padding: 92px 0; }
+  .cabeza { max-width: 640px; margin-bottom: 48px; }
+  .cabeza .sup { color: var(--rojo-osc); font-weight: 600; letter-spacing: .16em; font-size: .82rem; text-transform: uppercase; }
+  .cabeza h2 { font-size: clamp(2.2rem, 4.4vw, 3.3rem); font-weight: 800; color: var(--negro); margin: 10px 0 14px; }
+  .cabeza p { color: var(--suave); font-size: 1.08rem; }
+  .valores { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .valor { background: var(--blanco); border-radius: 14px; padding: 28px 24px; border-top: 4px solid var(--rojo); box-shadow: 0 10px 30px rgba(16,19,23,.06); }
+  .valor .num { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1rem; color: var(--rojo-osc); letter-spacing: .1em; }
+  .valor h3 { font-size: 1.65rem; color: var(--negro); margin: 6px 0 10px; }
+  .valor p { color: var(--suave); font-size: .98rem; }
+  .sobre { background: var(--blanco); }
+  .sobre .envoltura { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+  .sobre p { color: #3d444d; margin-bottom: 16px; font-size: 1.08rem; }
+  .cita-grande { background: var(--negro); color: var(--blanco); border-radius: 18px; padding: 40px 38px; position: relative; }
+  .cita-grande::before { content: "“"; position: absolute; top: -18px; left: 28px; font-family: 'Barlow Condensed', sans-serif; font-size: 8rem; line-height: 1; color: var(--rojo); }
+  .cita-grande p { color: #e4e8ec; font-size: 1.28rem; line-height: 1.5; margin: 18px 0 18px; }
+  .cita-grande .autor { color: #ffc94d; font-weight: 600; font-size: .95rem; letter-spacing: .04em; }
+  .servicios { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .serv { background: var(--blanco); border-radius: 14px; padding: 30px 26px; display: flex; flex-direction: column; gap: 12px; transition: transform .2s, box-shadow .2s; border: 1px solid rgba(16,19,23,.06); }
+  .serv:hover { transform: translateY(-4px); box-shadow: 0 18px 36px rgba(16,19,23,.1); }
+  .serv .ico { width: 52px; height: 52px; border-radius: 12px; background: var(--rojo-claro); display: grid; place-items: center; }
+  .serv .ico svg { width: 28px; height: 28px; fill: none; stroke: var(--rojo-osc); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .serv h3 { font-size: 1.5rem; color: var(--negro); }
+  .serv p { color: var(--suave); font-size: .98rem; }
+  .resenas-sec { background: var(--negro); color: var(--blanco); }
+  .resenas-sec .cabeza h2 { color: var(--blanco); }
+  .resenas-sec .cabeza .sup { color: var(--rojo); }
+  .resenas-sec .cabeza p { color: #aab2bc; }
+  .resumen { display: flex; align-items: center; gap: 22px; margin-bottom: 40px; flex-wrap: wrap; }
+  .resumen .gran { font-family: 'Barlow Condensed', sans-serif; font-size: 4.6rem; font-weight: 800; line-height: 1; }
+  .estrellas { color: #ffc94d; letter-spacing: .1em; font-size: 1.3rem; }
+  .resumen small { color: #aab2bc; display: block; }
+  .resenas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .resena { background: var(--grafito); border: 1px solid var(--linea); border-radius: 14px; padding: 26px; display: flex; flex-direction: column; gap: 14px; }
+  .resena p { color: #dfe4e9; font-size: 1rem; flex: 1; }
+  .resena .pie { display: flex; align-items: center; gap: 12px; }
+  .resena .ava { width: 40px; height: 40px; border-radius: 50%; background: var(--rojo); display: grid; place-items: center; font-weight: 700; color: var(--sobre-acento); }
+  .resena .pie strong { display: block; font-size: .95rem; }
+  .resena .pie small { color: #8f98a3; }
+  .fuente { margin-top: 26px; color: #8f98a3; font-size: .9rem; }
+  .fuente a { color: var(--rojo-texto); text-decoration: underline; }
+  .visita .envoltura { display: grid; grid-template-columns: .9fr 1.1fr; gap: 40px; align-items: stretch; }
+  .tarjeta { background: var(--blanco); border-radius: 18px; padding: 36px; box-shadow: 0 10px 30px rgba(16,19,23,.06); display: flex; flex-direction: column; gap: 22px; }
+  .fila { display: flex; gap: 16px; align-items: flex-start; }
+  .fila .i { width: 44px; height: 44px; border-radius: 10px; background: var(--rojo-claro); display: grid; place-items: center; flex: none; }
+  .fila .i svg { width: 22px; height: 22px; fill: var(--rojo-osc); }
+  .fila h3 { font-size: 1.25rem; color: var(--negro); margin-bottom: 4px; }
+  .fila p, .fila a { color: #3d444d; }
+  .fila a:hover { color: var(--rojo-osc); }
+  table.horario { border-collapse: collapse; width: 100%; max-width: 320px; }
+  table.horario td { padding: 5px 0; border-bottom: 1px dashed #e2ddd4; font-size: .98rem; }
+  table.horario td:last-child { text-align: right; font-weight: 600; color: var(--negro); }
+  table.horario tr.cerrado td:last-child { color: var(--suave); font-weight: 500; }
+  .mapa-caja { position: relative; border-radius: 18px; overflow: hidden; min-height: 420px; background: #dcd7ce; box-shadow: 0 10px 30px rgba(16,19,23,.08); }
+  .mapa-caja iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .mapa-botones { position: absolute; left: 16px; bottom: 16px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .mapa-botones .btn { box-shadow: 0 8px 20px rgba(0,0,0,.25); }
+  .mapa-botones .btn-blanco { background: var(--blanco); color: var(--negro); }
+  .final { background: var(--rojo); color: var(--sobre-acento); padding: 70px 0; text-align: center; position: relative; overflow: hidden; }
+  .final::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(-45deg, rgba(0,0,0,.05) 0 2px, transparent 2px 22px); }
+  .final .envoltura { position: relative; }
+  .final h2 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; }
+  .final p { font-size: 1.15rem; margin: 10px 0 28px; opacity: .85; }
+  .final .btn { background: var(--negro); color: #fff; font-size: 1.15rem; padding: 16px 30px; }
+  .final .btn:hover { background: #000; }
+  footer { background: var(--negro); color: #8f98a3; padding: 34px 0; font-size: .92rem; }
+  .tramo { white-space: nowrap; }
+  footer .envoltura { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-right: 100px; }
+  .flotante { position: fixed; right: 20px; bottom: 20px; z-index: 60; width: 62px; height: 62px; border-radius: 50%; background: var(--rojo); display: grid; place-items: center; box-shadow: 0 12px 28px rgba(0,0,0,.35); }
+  .flotante svg { width: 28px; height: 28px; fill: var(--sobre-acento); }
+  .flotante.wa { background: #25d366; }
+  .flotante.wa svg { fill: #fff; }
+  @media (max-width: 980px) {
+    .portada .envoltura, .sobre .envoltura, .visita .envoltura { grid-template-columns: 1fr; }
+    .ilustracion { max-width: 460px; margin: 0 auto; }
+    .valores { grid-template-columns: repeat(2, 1fr); }
+    .servicios, .resenas { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 700px) {
+    body { font-size: 16px; }
+    nav a.enl { display: none; }
+    .marca small { display: none; }
+    .marca { font-size: 1.1rem; gap: 10px; }
+    .marca .ico-marca { width: 34px; height: 34px; }
+    .cab .btn-peq { padding: 9px 13px; font-size: .88rem; gap: 7px; }
+    .envoltura { padding: 0 18px; }
+    .portada { padding: 64px 0 80px; }
+    section { padding: 68px 0; }
+    .valores, .servicios, .resenas { grid-template-columns: 1fr; }
+    .dato { flex: 1 1 100%; }
+    .acciones .btn { flex: 1 1 100%; justify-content: center; }
+    .tarjeta { padding: 26px; }
+    .mapa-caja { min-height: 360px; }
+    .cita-grande { padding: 34px 26px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="envoltura cab">
+    <a href="#" class="marca">
+      <span class="ico-marca"><svg viewBox="0 0 24 24"><rect x="8.5" y="2.5" width="7" height="4" rx="1.5"/><rect x="8" y="8.5" width="8" height="4" rx="1.5"/><rect x="8.5" y="14.5" width="7" height="4" rx="1.5"/><path d="M10.5 20.5h3"/></svg></span>
+      <span>FisioClinic<small>SITGES</small></span>
+    </a>
+    <nav>
+      <a class="enl" href="#servicios">Servicios</a>
+      <a class="enl" href="#opiniones">Opiniones</a>
+      <a class="enl" href="#visitanos">Dónde estamos</a>
+      <a class="btn btn-peq" href="tel:+34608362877"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>608 36 28 77</a>
+    </nav>
+  </div>
+</header>
+
+<section class="portada">
+  <div class="envoltura">
+    <div>
+      <span class="etiqueta">● Centro de fisioterapia en Sitges</span>
+      <h1>Fisioterapia <em>con vocación</em> en Sitges</h1>
+      <p class="lead">Te valoramos de forma individual, te explicamos el origen del problema y adaptamos el tratamiento y los ejercicios a lo que necesitas.</p>
+      <div class="acciones">
+        <a class="btn" href="tel:+34608362877"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Llamar para pedir cita</a>
+        <a class="btn btn-linea" href="https://www.google.com/maps/dir/?api=1&amp;destination=FisioClinic%20Centre%20de%20Rehabilitaci%C3%B3%20Sitges%2C%20Ctra.%20de%20les%20Costes%2C%2014%2C%2008870%20Sitges" target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+      <div class="datos">
+        <div class="dato"><b>4,9</b><span><strong>★★★★★</strong>en Google · 60 reseñas</span></div>
+        <div class="dato"><b>8:00</b><span><strong>Hasta las 20:00</strong>De lunes a viernes</span></div>
+      </div>
+    </div>
+    <div class="ilustracion" aria-hidden="true">
+      <svg viewBox="0 0 460 380" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="230" cy="190" r="170" fill="#14201f" stroke="#2a313a" stroke-width="2"/>
+    <circle cx="230" cy="190" r="140" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="4 10" opacity=".6"/>
+    <g fill="#e8e8e8">
+      <rect x="182" y="70" width="44" height="20" rx="8"/><rect x="172" y="76" width="64" height="8" rx="4"/>
+      <rect x="176" y="98" width="46" height="21" rx="8"/><rect x="164" y="104" width="70" height="9" rx="4.5"/>
+      <rect x="172" y="127" width="48" height="22" rx="8"/><rect x="158" y="133" width="76" height="9" rx="4.5"/>
+      <rect x="174" y="157" width="50" height="23" rx="8"/><rect x="160" y="164" width="78" height="9" rx="4.5"/>
+      <rect x="180" y="188" width="52" height="24" rx="8"/><rect x="166" y="195" width="80" height="10" rx="5"/>
+      <rect x="186" y="220" width="54" height="25" rx="8"/><rect x="172" y="228" width="82" height="10" rx="5"/>
+      <path d="M180 256h68c4 0 6 4 4 8l-30 44c-3 4-9 4-12 0l-34-44c-2-4 0-8 4-8z"/>
+    </g>
+    <g fill="#2dd4bf"><rect x="186" y="91" width="34" height="5" rx="2.5"/><rect x="182" y="120" width="36" height="5" rx="2.5"/><rect x="178" y="150" width="38" height="5" rx="2.5"/><rect x="182" y="181" width="40" height="5" rx="2.5"/><rect x="188" y="213" width="42" height="5" rx="2.5"/><rect x="194" y="246" width="42" height="6" rx="3"/></g>
+    <circle cx="216" cy="216" r="58" fill="none" stroke="#2dd4bf" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/>
+    <g transform="translate(352 108)"><circle r="36" fill="#0d1514" stroke="#2dd4bf" stroke-width="3"/><path d="M-7-20h14v13h13v14H7v13H-7V7h-13V-7h13z" fill="#2dd4bf"/></g>
+    <g transform="translate(98 262) rotate(-28)"><rect x="-34" y="-4.5" width="68" height="9" rx="4.5" fill="#e8e8e8"/><rect x="-44" y="-22" width="14" height="44" rx="5" fill="#2dd4bf"/><rect x="30" y="-22" width="14" height="44" rx="5" fill="#2dd4bf"/><rect x="-56" y="-14" width="12" height="28" rx="4" fill="#e8e8e8"/><rect x="44" y="-14" width="12" height="28" rx="4" fill="#e8e8e8"/></g>
+    <g fill="#2dd4bf"><circle cx="372" cy="196" r="7"/><circle cx="96" cy="128" r="6"/><circle cx="350" cy="276" r="5"/></g>
+    <path d="M386 168l14-12M94 168H74M362 296l12 10" stroke="#2dd4bf" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+    </div>
+  </div>
+</section>
+
+<section id="porque">
+  <div class="envoltura">
+    <div class="cabeza">
+      <span class="sup">Por qué nos eligen</span>
+      <h2>Lo que más destacan nuestros pacientes</h2>
+      <p>«Espalda», «vocación» y «lesión» son las palabras que más se repiten en nuestras reseñas de Google.</p>
+    </div>
+    <div class="valores">
+      <div class="valor"><span class="num">01</span><h3>Vocación</h3><p>Ganas de ayudar de verdad a cada paciente.</p></div>
+      <div class="valor"><span class="num">02</span><h3>Honestidad</h3><p>Tu bienestar va por delante de todo.</p></div>
+      <div class="valor"><span class="num">03</span><h3>Confianza</h3><p>Pacientes que llevan años tratándose con nosotros.</p></div>
+      <div class="valor"><span class="num">04</span><h3>Trato cercano</h3><p>Profesionales, humanos y empáticos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sobre">
+  <div class="envoltura">
+    <div>
+      <div class="cabeza" style="margin-bottom:24px">
+        <span class="sup">El centro</span>
+        <h2>Un centro de rehabilitación completo</h2>
+      </div>
+      <p>Estamos en la Ctra. de les Costes, 14, en Sitges. Tenemos un gimnasio bien equipado para complementar el tratamiento con ejercicio terapéutico.</p>
+      <p>No nos limitamos a los aparatos: hacemos una valoración individual, te explicamos el origen del problema y adaptamos los ejercicios a ti. Muchos pacientes vienen por Pili, con quien llevan años tratándose.</p>
+      <div class="acciones"><a class="btn" href="tel:+34608362877"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Pide cita</a></div>
+    </div>
+    <div class="cita-grande">
+      <p>No se limitan únicamente al uso de aparatología, sino que realizan una valoración individualizada, explican el origen del problema y adaptan el tratamiento y los ejercicios a las necesidades de cada paciente.</p>
+      <span class="autor">— Natalia G. · Reseña en Google</span>
+    </div>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="envoltura">
+    <div class="cabeza">
+      <span class="sup">Servicios</span>
+      <h2>Qué hacemos</h2>
+      <p>Si no ves lo que necesitas, llámanos y te lo decimos.</p>
+    </div>
+    <div class="servicios">
+      <div class="serv"><div class="ico"><svg viewBox="0 0 24 24"><rect x="8.5" y="2.5" width="7" height="4" rx="1.5"/><rect x="8" y="8.5" width="8" height="4" rx="1.5"/><rect x="8.5" y="14.5" width="7" height="4" rx="1.5"/><path d="M10.5 20.5h3"/></svg></div><h3>Fisioterapia y rehabilitación</h3><p>Espalda, hombro, pierna o una lesión: te valoramos y te tratamos.</p></div>
+      <div class="serv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></svg></div><h3>Ejercicio terapéutico</h3><p>Gimnasio bien equipado para trabajar activamente en tu recuperación.</p></div>
+      <div class="serv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Electroestimulación y masaje</h3><p>Combinamos electroestimulación, masaje y ejercicios según lo que necesites.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="resenas-sec" id="opiniones">
+  <div class="envoltura">
+    <div class="cabeza">
+      <span class="sup">Opiniones</span>
+      <h2>Lo que dicen de nosotros</h2>
+      <p>Reseñas reales de clientes en Google.</p>
+    </div>
+    <div class="resumen">
+      <div class="gran">4,9</div>
+      <div><div class="estrellas">★★★★★</div><small>60 reseñas en Google</small></div>
+    </div>
+    <div class="resenas">
+      <div class="resena"><div class="estrellas">★★★★★</div><p>“Quiero agradecer de corazón a Pili su profesionalidad y el trato recibido. Me dio cita enseguida y me escuchó con muchísima atención. Lo que más valoro es su honestidad: priorizó mi bienestar. ¡Recomiendo Fisioclinic al 100 %!”</p><div class="pie"><span class="ava">I</span><div><strong>Itziar F.</strong><small>Reseña de Google</small></div></div></div>
+      <div class="resena"><div class="estrellas">★★★★★</div><p>“Llevo años tratándome con Pilar y no puedo estar más agradecida. Es una gran profesional, muy cercana y siempre encuentra la mejor forma de ayudarte. Gracias a ella he mejorado muchísimo con mi problema de la pierna.”</p><div class="pie"><span class="ava">A</span><div><strong>Anna</strong><small>Reseña de Google</small></div></div></div>
+      <div class="resena"><div class="estrellas">★★★★★</div><p>“Estoy muy contenta con los resultados de la rehabilitación del hombro que estoy haciendo con Pilar. El dolor fue a la baja desde los primeros días y al alza la recuperación de los movimientos.”</p><div class="pie"><span class="ava">M</span><div><strong>Merce C.</strong><small>Reseña de Google</small></div></div></div>
+      <div class="resena"><div class="estrellas">★★★★★</div><p>“Excelente centro de fisioterapia, con un gimnasio muy bien equipado. Muchas gracias por, además de ser tan profesionales, actuar de forma tan humana, empática y agradable.”</p><div class="pie"><span class="ava">N</span><div><strong>Natalia G.</strong><small>Reseña de Google</small></div></div></div>
+    </div>
+    <p class="fuente">¿Ya nos conoces? <a href="https://www.google.com/maps/search/?api=1&amp;query=FisioClinic%20Centre%20de%20Rehabilitaci%C3%B3%20Sitges" target="_blank" rel="noopener">Déjanos tu opinión en Google</a></p>
+  </div>
+</section>
+
+<section class="visita" id="visitanos">
+  <div class="envoltura">
+    <div class="tarjeta">
+      <div class="cabeza" style="margin-bottom:0">
+        <span class="sup">Visítanos</span>
+        <h2>Te esperamos en Sitges</h2>
+      </div>
+      <div class="fila"><span class="i"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span><div><h3>Dirección</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=FisioClinic%20Centre%20de%20Rehabilitaci%C3%B3%20Sitges" target="_blank" rel="noopener">Ctra. de les Costes, 14<br>08870 Sitges</a></div></div>
+      <div class="fila"><span class="i"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><div><h3>Teléfono</h3><a href="tel:+34608362877">608 36 28 77</a></div></div>
+      <div class="fila"><span class="i"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4V6h-2v7.2l5 3 1-1.7-4-2.1z"/></svg></span><div style="flex:1"><h3>Horario</h3>
+        <table class="horario">
+          <tr><td>Lunes a viernes</td><td><span class="tramo">8:00 – 20:00</span></td></tr>
+          <tr><td>Sábado</td><td><span class="tramo">9:00 – 20:00</span></td></tr>
+          <tr><td>Domingo</td><td><span class="tramo">9:00 – 17:00</span></td></tr>
+        </table>
+      </div></div>
+    </div>
+    <div class="mapa-caja">
+      <iframe src="https://maps.google.com/maps?q=FisioClinic%20Centre%20de%20Rehabilitaci%C3%B3%20Sitges%2C%20Ctra.%20de%20les%20Costes%2C%2014%2C%2008870%20Sitges&amp;z=17&amp;hl=es&amp;output=embed" title="Mapa de FisioClinic Sitges en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <div class="mapa-botones">
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=FisioClinic%20Centre%20de%20Rehabilitaci%C3%B3%20Sitges%2C%20Ctra.%20de%20les%20Costes%2C%2014%2C%2008870%20Sitges" target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="btn btn-blanco" href="https://www.google.com/maps/search/?api=1&amp;query=FisioClinic%20Centre%20de%20Rehabilitaci%C3%B3%20Sitges" target="_blank" rel="noopener">Abrir en Google Maps ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="envoltura">
+    <h2>¿Te duele la espalda?</h2>
+    <p>Llámanos y te damos cita.</p>
+    <a class="btn" href="tel:+34608362877"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>608 36 28 77</a>
+  </div>
+</section>
+
+<footer>
+  <div class="envoltura">
+    <span>© 2026 FisioClinic Sitges · Ctra. de les Costes, 14 · Sitges</span>
+    <a href="tel:+34608362877">608 36 28 77</a>
+  </div>
+</footer>
+
+<a class="flotante" href="tel:+34608362877" aria-label="Llamar"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></a>
+
+</body>
+</html>
